@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Pieruccini - Auténtica Comida Italiana</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header con información del restaurante y carrito -->
+    <header>
+        <div class="logo-section">
+            <div class="logo">🍕</div>
+            <div class="store-name">Restaurante Pieruccini</div>
+        </div>
+        <div class="cart-section">
+            <div class="cart-icon" id="cartIcon">🛒</div>
+            <div class="cart-dropdown" id="cartDropdown">
+                <h3>Tu Pedido</h3>
+                <div id="cartItems">
+                    <div class="cart-empty">Tu carrito está vacío</div>
+                </div>
+                <button class="clear-cart-btn" id="clearCartBtn">Vaciar carrito</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de introducción -->
+    <section class="intro-section">
+        <h2>¡Benvenuti alla Famiglia Pieruccini!</h2>
+        <p>
+            Desde 1952, nuestra familia ha traído los auténticos sabores de Italia directamente 
+            a tu mesa. Con recetas tradicionales transmitidas de generación en generación, 
+            cada plato es preparado con los ingredientes más frescos y el amor de la nonna. 
+            ¡Descubre por qué somos el restaurante italiano favorito de la ciudad!
+        </p>
+    </section>
+
+    <!-- Sección de tienda -->
+    <section class="tienda-section">
+        <h2>MENÚ</h2>
+        <div class="productos-grid" id="productosGrid">
+            <!-- Los productos iniciales se cargarán aquí con el arrays de JavaScript -->
+        </div>
+    </section>
+
+    <!-- Sección agregar artículo -->
+    <section class="agregar-section">
+        <div class="agregar-container">
+            <h2>AGREGAR NUEVO PLATO</h2>
+            <form id="agregarForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre del plato:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="categoria">Categoría:</label>
+                    <input type="text" id="categoria" name="categoria" required>
+                </div>
+                <div class="form-group">
+                    <label for="ingredientes">Ingredientes principales:</label>
+                    <input type="text" id="ingredientes" name="ingredientes" required>
+                </div>
+                <div class="form-group">
+                    <label for="tamaño">Tamaño/Porción:</label>
+                    <input type="text" id="tamaño" name="tamaño" required>
+                </div>
+                <div class="form-group">
+                    <label for="imagen">URL de la imagen:</label>
+                    <input type="url" id="imagen" name="imagen" required>
+                </div>
+                <div class="form-group">
+                    <label for="precio">Precio:</label>
+                    <input type="number" id="precio" name="precio" step="0.01" min="0" required>
+                </div>
+                <button type="submit" class="submit-btn">Agregar plato</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
